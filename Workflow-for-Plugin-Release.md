@@ -6,7 +6,7 @@ Assuming the new version to be release is version 2.0
 
 1. Ensure the new version is correctly mentioned in `readme.txt` , `README.md` and `plugin-main-file.php`
 2. Ensure the new functionality/bug fixes are added in the `Changelog` section of `readme.txt`
-3. Ensure all plugin contributors are properly listed in `readme.txt`. Eg. New developers are working on the plugin, so their WordPress usernames need to be added in `Contributors` section of `readme.txt`
+3. Ensure all plugin contributors are properly listed in `readme.txt` and `README.md`. Eg. New developers are working on the plugin, so their WordPress usernames need to be added in `Contributors` section of `readme.txt` and `README.md`
 4. Ensure any new functionality that is added is compliant with the minimum WordPress version the plugin requires that is specified as `Requires at least` in `readme.txt`
 5. Ensure to modify the  `Tested up to` WordPress version in `readme.txt` based on the latest WordPress version
 6. Ensure the code works correctly with the PHP version as specified in `Requires PHP` of the `readme.txt` file.

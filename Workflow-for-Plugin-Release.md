@@ -10,11 +10,13 @@ Assuming the new version to be release is version 2.0
 4. Ensure any new functionality that is added is compliant with the minimum WordPress version the plugin requires that is specified as `Requires at least` in `readme.txt`
 5. Ensure to modify the  `Tested up to` WordPress version in `readme.txt` based on the latest WordPress version
 6. Ensure the code works correctly with the PHP version as specified in `Requires PHP` of the `readme.txt` file.
-7. If the repo requires the `vendor` directory to be committed in the repo, ensure to update those packages and test with latest packages before release. 
+7. Ensure the version number in `package.json` and `package-lock.json` is same as the new version of plugin. `npm version 2.0.0`
+8. Ensure the version number in `.po` file is same as the new version of plugin and copyright year is updated with the current year. `npm run language`
+9. If the repo requires the `vendor` directory to be committed in the repo, ensure to update those packages and test with latest packages before release. 
 `composer update`
-8. If the repo requires the `build` directory to be committed in the repo, ensure to build the assets prior to release.
+10. If the repo requires the `build` directory to be committed in the repo, ensure to build the assets prior to release.
 `npm run prod`
-9. A final test of the plugin should be done in completely new installations of WordPress with both the latest version of WordPress and the minimum version of WordPress supported by the plugin with error logs enabled and see if there’s any errors being thrown by our plugin.
+11. A final test of the plugin should be done in completely new installations of WordPress with both the latest version of WordPress and the minimum version of WordPress supported by the plugin with error logs enabled and see if there’s any errors being thrown by our plugin.
 
 ## Release
 
